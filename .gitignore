@@ -1,0 +1,17 @@
+# Ignore compiled binaries
+server
+client
+
+# Ignore object files
+*.o
+
+# Ignore temporary files
+*~
+*.swp
+
+# Ignore build directories if any
+build/
+obj/
+
+# Ignore macOS .DS_Store
+.DS_Store
